@@ -19,7 +19,7 @@ azure-mgmt-sql==3.0.1
 azure-mgmt-storage==23.0.1
 
 # MCP dependency
-mcp==1.13.1
+mcp==1.23.0
 
 # Additional dependencies (add as needed)
 # pytest==8.4.1

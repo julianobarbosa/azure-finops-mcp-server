@@ -4,7 +4,7 @@
 
 # Azure SDK dependencies
 azure-common==1.1.28
-azure-core==1.35.0
+azure-core==1.38.0
 azure-identity==1.24.0
 azure-mgmt-advisor==9.0.0
 azure-mgmt-compute==36.0.0
